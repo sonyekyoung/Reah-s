@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 말씀</title>
+<style>
+  /* 정사각형 1080x1080 카드. 브라우저로 열어 캡처하면 SNS용 이미지가 된다. */
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #ece6da; font-family: "Noto Serif KR", "Nanum Myeongjo", serif; }
+  .card { width: min(92vw, 540px); aspect-ratio: 1 / 1; box-sizing: border-box; padding: 8%; background: #fffdf7; border: 1px solid #d8ccb4; border-radius: 6px; display: flex; flex-direction: column; gap: 4%; color: #2d2a26; }
+  .label { font-size: 0.8rem; letter-spacing: 0.15em; color: #8a6d3b; }
+  .verse { font-size: 1.35rem; line-height: 1.6; font-weight: 600; }
+  .ref { font-size: 0.9rem; color: #6b6257; text-align: right; }
+  .body { font-size: 1rem; line-height: 1.7; }
+  hr { border: none; border-top: 1px solid #e3d9c6; width: 30%; margin: 0 auto; }
+  .footer { margin-top: auto; font-size: 0.8rem; color: #8a6d3b; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="label">오늘의 말씀</div>
+    <div class="verse">{{말씀 본문}}</div>
+    <div class="ref">({{책 장,절}})</div>
+    <hr>
+    <div class="body">{{묵상 두세 문장}}</div>
+    <div class="body"><strong>오늘의 실천</strong> · {{실천 하나}}</div>
+    <div class="body"><strong>화살기도</strong> · {{한 줄 기도}}</div>
+    <div class="footer">✝ 복음화발전소 · 치우치유TV</div>
+  </div>
+</body>
+</html>
